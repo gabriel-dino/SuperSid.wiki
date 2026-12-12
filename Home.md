@@ -11,3 +11,5 @@ Super Sid Expanded Edition is a platformer by Gabriel Dino. Guide Sid, a sloth w
 | [Level Editor and Sharing](Level-Editor-and-Sharing) | Building, testing, saving and importing custom trails |
 
 The release for this edition includes a Windows x64 executable, a signed Android APK and a Linux x86_64 AppImage. [Download Super Sid 1.7.0](https://github.com/gabriel-dino/SuperSid/releases/tag/1.7.0)
+
+<!-- This revision records the repository owner's corrected Git author identity. -->
